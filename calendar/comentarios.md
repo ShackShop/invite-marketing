@@ -1,12 +1,12 @@
-# Comentarios para pegar a mano (semana del 23 al 29 nov 2026)
+# Comentarios para pegar a mano (semana del 30 nov al 6 dic 2026)
 
 Úsalos en publicaciones y grupos donde alguien busque invitaciones. Uno por lugar, sin repetir el mismo en un grupo.
 
-1. Si te sirve: en in-vite.mx la diseñas tú gratis y solo pagas $350 MXN al activarla. Incluye confirmaciones y pases QR.
-2. Yo te recomiendo in-vite.mx 🙌 tus invitados confirman desde el enlace y te llega un aviso por WhatsApp cada vez que alguien confirma.
-3. ¿Ya viste in-vite.mx? Le cuentas tu evento a la IA y te arma la invitación completa; tú solo ajustas lo que quieras.
-4. Para la posada también hay estilo listo en in-vite.mx 🎄 la mandas por WhatsApp y tus invitados no descargan nada.
-5. Si tienes familia en Estados Unidos, en in-vite.mx la invitación va en español e inglés y cada quien la lee en su idioma.
-6. En in-vite.mx es pago único de $350 MXN, invitados ilimitados y sin cobros por confirmación. Diseñarla es gratis.
-7. Te puede servir in-vite.mx: además de la invitación trae lista de invitados (descargable en Excel) y acomodo de mesas.
-8. Para XV, boda o bautizo, en in-vite.mx eliges un estilo listo y lo cambias tú desde el cel o la compu, se ve igual en los dos 💌
+1. Para la posada 🎄 en in-vite.mx hay estilo listo: la mandas por WhatsApp, tus invitados confirman en un toque y te avisa cada confirmación.
+2. Si no quieres llamar a cada invitado para saber si va: en in-vite.mx confirman desde el enlace y ves la lista al momento (quién va, cuántos y quién no).
+3. Diseñarla en in-vite.mx es gratis; solo pagas $350 MXN al activarla, pago único y todo incluido.
+4. ¿Recién comprometidos? 💍 En in-vite.mx le cuentas tu boda a la IA y te arma textos, itinerario y diseño; luego tú ajustas lo que quieras.
+5. Para XV años también funciona in-vite.mx 👑 eliges un estilo listo, cambias colores, fotos y música desde el cel o la compu.
+6. Si tienes invitados en Estados Unidos, en in-vite.mx la invitación es bilingüe y cada quien la lee en su idioma.
+7. Por si te sirve: in-vite.mx trae pases QR que se escanean con el celular en la entrada, y acomodo de mesas.
+8. En in-vite.mx los invitados no descargan nada: abren el enlace por WhatsApp y confirman. Invitados ilimitados, sin cobros por confirmación.

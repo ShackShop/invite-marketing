@@ -43,7 +43,7 @@ Responden una duda real (cuándo mandar invitaciones, qué poner, errores al con
 - Config en `variantes/tips-<tema>.json`: `{lang, music, hook:{text,shot,tag}, tips:[{title,text,shot}], cta:{text,line,small[]}}`. Los `shot` son capturas reales en `fabrica/capturas/es|en/`.
 - Render: `cd fabrica && python3 tips.py ../variantes/tips-x.json ../reels/tips-x.mp4` (~30 s). Sin emojis en el video (la fuente no los tiene); en el texto del post sí.
 - Los consejos generales (tiempos, etiqueta) pueden venir de investigación; todo lo que se diga de In-Vite sale de `facts.md`.
-- Se reusan cada 21 días o más con texto nuevo. Ya hechos: cuando-mandar (es/en), que-poner, errores-confirmaciones.
+- Se reusan cada 21 días o más con texto nuevo. Ya hechos: cuando-mandar (es/en), que-poner, errores-confirmaciones, sin-llamar, posada, recien-comprometidos, rsvp-mistakes (en), what-to-include (en).
 
 ## Calendario: `calendar/calendar.json`
 ```json

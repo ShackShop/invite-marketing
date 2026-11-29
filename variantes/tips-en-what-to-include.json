@@ -1,0 +1,43 @@
+{
+ "lang": "en",
+ "music": 1,
+ "hook": {
+  "text": "What your wedding invitation must include",
+  "shot": "en/37_sobre_personal",
+  "tag": "Checklist"
+ },
+ "tips": [
+  {
+   "title": "Names, date and time",
+   "text": "Front and center",
+   "shot": "en/18_editor"
+  },
+  {
+   "title": "Venue with directions",
+   "text": "One tap to the map",
+   "shot": "en/21_ubicacion"
+  },
+  {
+   "title": "Your schedule",
+   "text": "Ceremony, dinner, party",
+   "shot": "en/20_scroll2"
+  },
+  {
+   "title": "RSVP with a deadline",
+   "text": "3 to 4 weeks before the date",
+   "shot": "en/10_confirmacion"
+  },
+  {
+   "title": "Both languages",
+   "text": "If you have guests in the US and Mexico",
+   "shot": "en/24_bilingue"
+  }
+ ],
+ "cta": {
+  "text": "In-Vite's AI assistant builds it from what you tell it, in English and Spanish",
+  "line": "Design yours free at",
+  "small": [
+   "$350 MXN (about $19 USD) only when you activate it"
+  ]
+ }
+}

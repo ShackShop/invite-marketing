@@ -1,0 +1,38 @@
+{
+ "lang": "es",
+ "music": 0,
+ "hook": {
+  "text": "Tu posada: 4 cosas que tu invitación necesita",
+  "shot": "es/36_whatsapp_previa",
+  "tag": "Guárdalo"
+ },
+ "tips": [
+  {
+   "title": "Mándala con 2 a 3 semanas",
+   "text": "En diciembre todos tienen fiesta: avisa antes",
+   "shot": "es/02_nueva"
+  },
+  {
+   "title": "Dirección con mapa",
+   "text": "Que nadie se pierda llegando",
+   "shot": "es/21_ubicacion"
+  },
+  {
+   "title": "Pide que confirmen",
+   "text": "Así sabes cuánto ponche y cuántos tamales preparar",
+   "shot": "es/10_confirmacion"
+  },
+  {
+   "title": "Pregunta lo que necesitas",
+   "text": "Por ejemplo, si van con niños",
+   "shot": "es/09_secciones"
+  }
+ ],
+ "cta": {
+  "text": "In-Vite tiene estilo listo para posada: la mandas por WhatsApp y te avisa cada confirmación",
+  "line": "Diséñala gratis en",
+  "small": [
+   "$350 MXN solo al activarla"
+  ]
+ }
+}

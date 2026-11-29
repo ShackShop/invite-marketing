@@ -1,0 +1,33 @@
+{
+ "lang": "en",
+ "music": 2,
+ "hook": {
+  "text": "3 RSVP mistakes that ruin your headcount",
+  "shot": "en/37_sobre_personal",
+  "tag": "Avoid them"
+ },
+ "tips": [
+  {
+   "title": "RSVPs scattered across chats",
+   "text": "Use a one-tap form instead",
+   "shot": "en/34_whatsapp"
+  },
+  {
+   "title": "Not saying how many seats",
+   "text": "One link per guest, with their name and seats",
+   "shot": "en/37_sobre_personal"
+  },
+  {
+   "title": "No RSVP deadline",
+   "text": "Set it 3 to 4 weeks before",
+   "shot": "en/10_confirmacion"
+  }
+ ],
+ "cta": {
+  "text": "With In-Vite every guest gets a QR pass and you get a WhatsApp alert for each RSVP",
+  "line": "Design yours free at",
+  "small": [
+   "Unlimited guests, no per-RSVP fees"
+  ]
+ }
+}

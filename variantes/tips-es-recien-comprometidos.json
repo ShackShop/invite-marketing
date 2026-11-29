@@ -1,0 +1,38 @@
+{
+ "lang": "es",
+ "music": 3,
+ "hook": {
+  "text": "¿Te pidieron matrimonio? Tus primeros 4 pasos",
+  "shot": "es/30_invitado_portada",
+  "tag": "Guárdalo"
+ },
+ "tips": [
+  {
+   "title": "Elijan fecha y lugar",
+   "text": "Todo lo demás depende de eso",
+   "shot": "es/21_ubicacion"
+  },
+  {
+   "title": "Hagan la lista de invitados",
+   "text": "Así saben cuántos lugares necesitan",
+   "shot": "es/40_lista"
+  },
+  {
+   "title": "Save the date: 4 a 6 meses antes",
+   "text": "9 meses si hay invitados que viajan",
+   "shot": "es/18_editor"
+  },
+  {
+   "title": "Invitación: 6 a 8 semanas antes",
+   "text": "Con fecha límite para confirmar",
+   "shot": "es/10_confirmacion"
+  }
+ ],
+ "cta": {
+  "text": "En In-Vite la IA arma tu invitación con lo que le cuentas, en español e inglés",
+  "line": "Diséñala gratis en",
+  "small": [
+   "$350 MXN solo al activarla"
+  ]
+ }
+}
