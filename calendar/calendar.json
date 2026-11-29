@@ -266,11 +266,11 @@
       "ig_id": "18580374373076864",
       "fb_id": "774590909061507_122191598714971470",
       "published_at": "2026-11-28T13:47:29-06:00",
-      "note": "Instagram, historia y Facebook publicados. YouTube: subida limitada (rate-limited), no se reintentó. Antes de volver a subirlo, revisar que no esté ya en el canal.",
+      "note": "Instagram, historia y Facebook publicados. YouTube: subida limitada (rate-limited), no se reintentó. Antes de volver a subirlo, revisar que no esté ya en el canal. | YouTube: ya está en el canal (9I6_kzg6Vfs, 'Tutorial', 49 s, 13:45); NO volver a subir.",
       "note_prev_video": "reels/2026-11-28-b-r3.mp4",
       "lang": "es",
       "story_id": "17999432468877719",
-      "yt_id": null
+      "yt_id": "9I6_kzg6Vfs"
     },
     {
       "id": "2026-11-28-noche",
@@ -278,11 +278,12 @@
       "slot": "noche",
       "video": "reels/2026-11-28-c-r4.mp4",
       "caption": "¿Tu invitación se ve distinta en la compu y en el cel? 📱💻\nEn In-Vite la editas en cualquiera de los dos y se ve igual: lo que ves es lo que verán tus invitados.\nCambia colores, fotos, textos y música tú misma.\n👉 Diséñala gratis en in-vite.mx\n#invitacionesdigitales #boda #xvaños #invitacionweb #invitacionpersonalizada #novias2027",
-      "status": "pendiente",
-      "ig_id": null,
-      "fb_id": null,
-      "published_at": null,
-      "note": null
+      "status": "publicado",
+      "ig_id": "17982861249138388",
+      "fb_id": "774590909061507_122191642382971470",
+      "published_at": "2026-11-28T19:47:00-06:00",
+      "note": "Instagram y Facebook publicados. YouTube: ya estaba en el canal (4CDAhEMh3l0, 'Cambios', 19 s, público desde las 19:45); no se subió de nuevo.",
+      "yt_id": "4CDAhEMh3l0"
     },
     {
       "id": "2026-11-29-tarde",
