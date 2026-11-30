@@ -18,3 +18,5 @@
 - Temporada: posadas (16–24 dic, la invitación sale 2–3 semanas antes → consejo el mié 2), pedidas de mano de diciembre y bodas/XV 2027.
 - Mezcla: 4 confirmaciones (r2), 2 hazla tú (r1), 2 IA (r3), 1 cambios (r4), 5 consejos.
 - Limpieza: ningún reel tiene más de 30 días publicado; no se borró nada. reels/ ≈ 110 MB.
+
+- 29 nov: Windsor.ai aparece con plan de prueba (Trial); fecha de vencimiento no visible. Ya se avisó a Erick esa noche: no repetir el aviso salvo que falle una publicación.
