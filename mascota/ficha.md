@@ -1,6 +1,6 @@
 # Mascota de In-Vite: el ajolote (borrador, 3 dic 2026)
 
-Estado: en definición con Erick. Nombre por elegir (propuestas: **Vito**, Lolo, Axo).
+Nombre: **Vito** (elegido por Erick el 3 dic 2026; viene de In-Vite). Masculino.
 
 ## Estilo de referencia (lo que mostró Erick)
 - Animal **antropomorfo hiperrealista**: de pie, del tamaño de un niño de ~8 años, con ropa, manos expresivas y boca que vocaliza.
@@ -11,7 +11,7 @@ Estado: en definición con Erick. Nombre por elegir (propuestas: **Vito**, Lolo,
 ## Cómo se ve (siempre igual)
 - Piel **rosa pastel** natural de ajolote, ojos negros pequeños y brillantes, sonrisa ancha.
 - **Branquias** (las "plumitas" de la cabeza) rosa más intenso.
-- Ropa: **chaleco menta** `#4FB69D` sobre camisa blanca, **moño rosa** `#EE92AA`, tenis blancos.
+- Ropa: **chaleco menta** `#4FB69D` sobre camisa blanca, **corbatín gris pizarra** `#3D4B56`, **pañuelo rosa** `#EE92AA` asomando del bolsillo del chaleco, tenis blancos. (El rosa de marca ya lo aporta su piel; en la ropa el rosa va solo como detalle.)
 - Accesorio fijo: un celular en la mano (muestra invitaciones) o un sobre con el logo.
 - Cola visible detrás.
 
