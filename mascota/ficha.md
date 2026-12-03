@@ -11,7 +11,7 @@ Nombre: **Vito** (elegido por Erick el 3 dic 2026; viene de In-Vite). Masculino.
 ## Cómo se ve (siempre igual)
 - Piel **rosa pastel** natural de ajolote, ojos negros pequeños y brillantes, sonrisa ancha.
 - **Branquias** (las "plumitas" de la cabeza) rosa más intenso.
-- Ropa: **chaleco menta** `#4FB69D` sobre camisa blanca, **corbatín gris pizarra** `#3D4B56`, **pañuelo rosa** `#EE92AA` asomando del bolsillo del chaleco, tenis blancos. (El rosa de marca ya lo aporta su piel; en la ropa el rosa va solo como detalle.)
+- Ropa (look fresco, formal casual): **playera blanca de cuello redondo** bajo un **chaleco menta** `#4FB69D` abierto, **pañuelo rosa** `#EE92AA` asomando del bolsillo del chaleco, tenis blancos. Sin corbatín ni camisa. (El rosa de marca ya lo aporta su piel; en la ropa el rosa va solo como detalle.)
 - Accesorio fijo: un celular en la mano (muestra invitaciones) o un sobre con el logo.
 - Cola visible detrás.
 
