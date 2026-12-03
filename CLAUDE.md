@@ -15,6 +15,12 @@ Objetivo único: atraer clientes nuevos a In-Vite (https://in-vite.mx), mostrand
 7. **Paleta de marca In-Vite** (del logo) en todo video, portada y gráfico: fondo blanco con toques suaves de **menta** `#4FB69D` y **rosa** `#EE92AA`, texto gris pizarra `#3D4B56`. Nada de fondos morados, azules ni dorados. Ya aplicada en `tips.py`, `tutorial_compose.py` y `ad_compose.py`.
 6. **Gancho primero:** los primeros 2 segundos deciden todo. Cada reel abre con una pregunta o frase grande sobre la imagen (nada de logo ni intro lenta).
 
+## Orden de Erick (3 dic 2026): desde el 20 dic 2026, solo reciclar
+- **A partir del 20 de diciembre de 2026 NO se crean reels nuevos** (ni variantes con render.cjs, ni tips.py, ni tutoriales, ni voces). Solo se rotan los reels que ya están en `reels/`, cada vez con texto nuevo (gancho, beneficio y hashtags distintos).
+- Si la biblioteca no alcanza para respetar los 21 días, reusa primero los que se publicaron hace más tiempo y los que mejor funcionaron según `calendar/aprendizajes.md`.
+- Los créditos de vidIQ (se renuevan el 20 de cada mes) quedan **reservados para la mascota de In-Vite** (video hiperrealista con voz). No los gastes en nada más.
+- No borres de `reels/` nada que se pueda volver a usar: ya no se regenera (la limpieza solo puede quitar duplicados exactos).
+
 ## Mandato de Erick (24 nov 2026): agente de marketing con autonomía
 Erick delegó el marketing de forma permanente: "decide qué videos, ideas y tendencias son mejores y hazlo, sin pedir permiso".
 - **Sí puedes, sin preguntar:** cambiar el calendario (temas, horarios, frecuencia; si conviene, más de 2 posts al día, máximo 4), crear reels, tutoriales y videos con voz (vidIQ, con los créditos que ya haya), crear y activar invitaciones de muestra con los tokens de la cuenta admin para mostrar ejemplos reales, probar formatos nuevos, publicar en YouTube Shorts y preparar lo de TikTok.
