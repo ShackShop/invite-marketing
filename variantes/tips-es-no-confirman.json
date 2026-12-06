@@ -1,0 +1,38 @@
+{
+ "lang": "es",
+ "music": 0,
+ "hook": {
+  "text": "¿Tus invitados no confirman?",
+  "shot": "es/29_invitado_sobre",
+  "tag": "Haz esto"
+ },
+ "tips": [
+  {
+   "title": "Pon fecha límite",
+   "text": "Clara y visible en la invitación",
+   "shot": "es/10_confirmacion"
+  },
+  {
+   "title": "Que confirmar tome un toque",
+   "text": "Sin descargar nada",
+   "shot": "es/31_rsvp"
+  },
+  {
+   "title": "Un enlace con su nombre",
+   "text": "Que se sienta hecha para cada quien",
+   "shot": "es/37_sobre_personal"
+  },
+  {
+   "title": "Revisa tu lista",
+   "text": "Y escríbele solo a quien falte",
+   "shot": "es/33_lista1"
+  }
+ ],
+ "cta": {
+  "text": "En In-Vite te llega un WhatsApp cada vez que alguien confirma",
+  "line": "Diséñala gratis en",
+  "small": [
+   "$350 MXN solo al activarla, pago único"
+  ]
+ }
+}

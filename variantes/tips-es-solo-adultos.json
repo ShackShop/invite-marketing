@@ -1,0 +1,38 @@
+{
+ "lang": "es",
+ "music": 1,
+ "hook": {
+  "text": "¿Cómo decir \"sin niños\" sin quedar mal?",
+  "shot": "es/29_invitado_sobre",
+  "tag": "Etiqueta"
+ },
+ "tips": [
+  {
+   "title": "Dilo en la invitación",
+   "text": "Con una frase amable, no en letra chiquita",
+   "shot": "es/20_scroll2"
+  },
+  {
+   "title": "Un enlace por invitado",
+   "text": "Con su nombre y sus lugares",
+   "shot": "es/37_sobre_personal"
+  },
+  {
+   "title": "Lugares fijos",
+   "text": "Cada quien confirma los lugares que le diste",
+   "shot": "es/31_rsvp"
+  },
+  {
+   "title": "Avisa con tiempo",
+   "text": "Para que organicen quién cuida a los niños",
+   "shot": "es/32_confirmado"
+  }
+ ],
+ "cta": {
+  "text": "En In-Vite eliges lugares fijos, libres o por enlace personal",
+  "line": "Diséñala gratis en",
+  "small": [
+   "Invitados ilimitados, sin cobros por confirmación"
+  ]
+ }
+}

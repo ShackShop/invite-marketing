@@ -1,0 +1,38 @@
+{
+ "lang": "es",
+ "music": 2,
+ "hook": {
+  "text": "¿Tú organizas la cena de Navidad?",
+  "shot": "es/29_invitado_sobre",
+  "tag": "4 consejos"
+ },
+ "tips": [
+  {
+   "title": "Invita 2 semanas antes",
+   "text": "Diciembre se llena rápido",
+   "shot": "es/30_invitado_portada"
+  },
+  {
+   "title": "Hora y dirección claras",
+   "text": "Para que nadie llegue perdido",
+   "shot": "es/21_ubicacion"
+  },
+  {
+   "title": "Pide que confirmen",
+   "text": "Así sabes cuánta comida preparar",
+   "shot": "es/31_rsvp"
+  },
+  {
+   "title": "Pregunta lo que necesites",
+   "text": "¿Cuántos niños? Tú eliges las preguntas",
+   "shot": "es/10_confirmacion"
+  }
+ ],
+ "cta": {
+  "text": "En In-Vite hay estilos listos para posada y reuniones, y te avisa cada confirmación por WhatsApp",
+  "line": "Diséñala gratis en",
+  "small": [
+   "$350 MXN solo al activarla"
+  ]
+ }
+}

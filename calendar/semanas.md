@@ -20,3 +20,9 @@
 - Limpieza: ningún reel tiene más de 30 días publicado; no se borró nada. reels/ ≈ 110 MB.
 
 - 29 nov: Windsor.ai aparece con plan de prueba (Trial); fecha de vencimiento no visible. Ya se avisó a Erick esa noche: no repetir el aviso salvo que falle una publicación.
+
+## Semana 7–13 dic 2026 (preparada el 6 dic)
+- 14 posts (tarde y noche). Reusados 8: los 3 reels nunca publicados (25-a r1, 26-b r3, 26-c r1) y, ya cumplidos los 21 días, base-01, base-02, base-04, 22-a y 22-b (el r2 "¿Ya sabes cuántos van?" fue de los mejores: 118 de alcance), cada uno con texto nuevo.
+- Creados 6 reels de consejos con tips.py (sin créditos de vidIQ): tips-es-no-confirman, tips-es-solo-adultos, tips-es-xv-2027, tips-es-cena-navidad, tips-en-plus-ones y tips-en-bilingual. Los 2 en inglés van en noche (mar 8 y jue 10).
+- Por qué: el alcance de IG cayó a 3–8 por reel; lo que retuvo fue XV y mesas, y los consejos son lo que mejor funciona en YouTube. Temas sacados de lo que la gente busca: cómo decir "sin niños", invitados que no confirman, acompañantes, cena de Navidad, XV 2027.
+- Limpieza: ningún reel tiene más de 30 días publicado; no se borró nada. reels/ ≈ 135 MB.

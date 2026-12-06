@@ -40,3 +40,22 @@ Conclusiones:
 2. Ganchos con dolor concreto y pregunta corta (compu/cel, cuántos van) son los que bajan los saltos a 63–69%.
 3. Los tutoriales con voz largos (74–76 s) no rinden en ninguna red: no hacer más por ahora.
 4. Se mantiene 2 posts/día: el alcance por post en IG es bajo y subir frecuencia no tiene datos que lo respalden. Lo fuerte (consejos y confirmaciones) va al fin de semana.
+
+## Semana 3 (30 nov–6 dic 2026) · revisado el 6 dic
+Instagram @in_vite2025 (Windsor, al 6 dic). **El alcance se desplomó:** 3–8 por reel (la semana pasada 8–19 y un 114). Ningún reel despegó.
+| Reel | Slot | Alcance | Reprod. | Saltos <3 s | Vista prom. |
+|---|---|---|---|---|---|
+| 25-b r2 "¿Cuántos sí van?" | tarde lun 30 | 7 | 8 | 100% | 3.8 s |
+| tips sin-llamar | noche lun 30 | 10 | 18 | 80% | 3.1 s |
+| tips posada | tarde mié 2 | 6 | 16 | 83% | 4.0 s |
+| 27-c r2 mesas a mano | noche jue 3 | 3 | 12 | 67% | **16.1 s** |
+| 29-c r3 "¿XV en 2027?" (IA) | tarde vie 4 | 4 | 9 | **60%** | 6.7 s · **1 guardado** (el primero) |
+| tips-en what-to-include | noche vie 4 | 5 | 6 | 100% | 1.2 s |
+| tips recién-comprometidos | tarde dom 6 | 6 | 9 | 100% | 1.5 s |
+- Total semana IG ≈ 75 de alcance en 13 reels (semana 2 ≈ 250). Guardados 1, compartidos 0.
+- Facebook (página): 253 reproducciones de video de 3 s y ~230 espectadores únicos/día (semana 2: 425 reproducciones y ~480/día). 1 seguidor nuevo (9 en total).
+- YouTube: Windsor no dio datos hoy (cuota diaria de la API de Windsor agotada). Solo 3 Shorts se subieron esta semana; los demás quedaron "rate-limited" por la cuota de subidas de YouTube.
+Conclusiones:
+1. Lo que retiene (XV con IA, mesas a mano) son temas concretos de XV y mesas; los ganchos genéricos de "hazla tú" se saltan.
+2. El formato de plantilla repetido parece cansar: esta semana 6 consejos nuevos con temas de etiqueta que la gente busca ("sin niños", "no plus-ones", "no confirman", cena de Navidad, XV 2027, bilingüe) y textos que piden guardar.
+3. Medir el próximo domingo: si el alcance de IG sigue en <10 por reel, probar 3 posts/día en fin de semana o un formato distinto (carrusel/historia) en vez de más reels de plantilla.

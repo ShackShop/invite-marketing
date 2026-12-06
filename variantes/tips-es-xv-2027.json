@@ -1,0 +1,39 @@
+{
+ "lang": "es",
+ "music": 3,
+ "hook": {
+  "text": "¿XV años en 2027? Empieza por aquí",
+  "shot": "es/14_estilos",
+  "tag": "Checklist"
+ },
+ "tips": [
+  {
+   "title": "Nombre, fecha y hora",
+   "text": "Lo primero que se ve",
+   "shot": "es/18_editor"
+  },
+  {
+   "title": "Misa y fiesta, en orden",
+   "text": "Un itinerario claro del día",
+   "shot": "es/20_scroll2"
+  },
+  {
+   "title": "Papás y padrinos",
+   "text": "Los nombres que no pueden faltar",
+   "shot": "es/09_secciones"
+  },
+  {
+   "title": "Confirmación con fecha límite",
+   "text": "Para cerrar la cuenta de mesas",
+   "shot": "es/10_confirmacion"
+  }
+ ],
+ "cta": {
+  "text": "En In-Vite hay estilos listos para XV años; cambias colores, fotos y música",
+  "line": "Diséñala gratis en",
+  "small": [
+   "Desde el celular o la compu",
+   "$350 MXN solo al activarla"
+  ]
+ }
+}

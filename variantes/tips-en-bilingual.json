@@ -1,0 +1,38 @@
+{
+ "lang": "en",
+ "music": 3,
+ "hook": {
+  "text": "Guests in Mexico and the US?",
+  "shot": "en/18_editor",
+  "tag": "Bilingual events"
+ },
+ "tips": [
+  {
+   "title": "One invitation, two languages",
+   "text": "Each guest reads it in theirs",
+   "shot": "en/24_bilingue"
+  },
+  {
+   "title": "Send it over WhatsApp",
+   "text": "Just a link, nothing to download",
+   "shot": "en/34_whatsapp"
+  },
+  {
+   "title": "Send it early",
+   "text": "Guests coming from the US need time to plan",
+   "shot": "en/20_scroll2"
+  },
+  {
+   "title": "QR pass at the door",
+   "text": "Scanned with a phone",
+   "shot": "en/39_pase_qr"
+  }
+ ],
+ "cta": {
+  "text": "Design it free on In-Vite and pay only when you activate it",
+  "line": "Design yours free at",
+  "small": [
+   "$350 MXN (about $19 USD), one-time payment"
+  ]
+ }
+}
