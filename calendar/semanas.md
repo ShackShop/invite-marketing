@@ -26,3 +26,4 @@
 - Creados 6 reels de consejos con tips.py (sin créditos de vidIQ): tips-es-no-confirman, tips-es-solo-adultos, tips-es-xv-2027, tips-es-cena-navidad, tips-en-plus-ones y tips-en-bilingual. Los 2 en inglés van en noche (mar 8 y jue 10).
 - Por qué: el alcance de IG cayó a 3–8 por reel; lo que retuvo fue XV y mesas, y los consejos son lo que mejor funciona en YouTube. Temas sacados de lo que la gente busca: cómo decir "sin niños", invitados que no confirman, acompañantes, cena de Navidad, XV 2027.
 - Limpieza: ningún reel tiene más de 30 días publicado; no se borró nada. reels/ ≈ 135 MB.
+- 7 dic: Windsor confirma el límite de YouTube: 1 subida al día para el equipo (se reinicia a medianoche hora del Pacífico, 2:00 a. m. CDMX). Solo cabe el Short de la tarde; noche y atrasados no entran. Se avisó a Erick este día: no repetirlo.
