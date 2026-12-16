@@ -1,0 +1,29 @@
+{
+ "lang": "es",
+ "music": 0,
+ "hook": {
+  "text": "¿Qué fecha límite poner para confirmar?",
+  "shot": "es/29_invitado_sobre"
+ },
+ "tips": [
+  {
+   "title": "Cuenta hacia atrás",
+   "text": "Parte del día en que debes avisar al salón",
+   "shot": "es/10_confirmacion"
+  },
+  {
+   "title": "Deja margen",
+   "text": "Da unos días para buscar a quien falte",
+   "shot": "es/33_lista1"
+  },
+  {
+   "title": "Escríbela clara",
+   "text": "Con día y mes, no \"lo antes posible\"",
+   "shot": "es/31_rsvp"
+  }
+ ],
+ "cta": {
+  "text": "En In-Vite pones la fecha límite de confirmación",
+  "line": "Diséñala gratis en"
+ }
+}
