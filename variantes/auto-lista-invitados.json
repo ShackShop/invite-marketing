@@ -1,0 +1,29 @@
+{
+ "lang": "es",
+ "music": 1,
+ "hook": {
+  "text": "Cómo armar tu lista de invitados sin pleitos",
+  "shot": "es/30_invitado_portada"
+ },
+ "tips": [
+  {
+   "title": "Define el número",
+   "text": "Primero el presupuesto, luego los nombres",
+   "shot": "es/33_lista1"
+  },
+  {
+   "title": "Haz grupos",
+   "text": "Familia, amigos y trabajo",
+   "shot": "es/40_lista"
+  },
+  {
+   "title": "Cuenta por familia",
+   "text": "Anota cuántos lugares lleva cada una",
+   "shot": "es/37_sobre_personal"
+  }
+ ],
+ "cta": {
+  "text": "Con In-Vite ves quién va y cuántos son",
+  "line": "Diséñala gratis en"
+ }
+}
