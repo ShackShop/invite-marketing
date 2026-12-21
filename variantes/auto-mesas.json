@@ -1,0 +1,29 @@
+{
+ "lang": "es",
+ "music": 2,
+ "hook": {
+  "text": "¿Cómo acomodar las mesas sin dolor de cabeza?",
+  "shot": "es/29_invitado_sobre"
+ },
+ "tips": [
+  {
+   "title": "Espera confirmaciones",
+   "text": "Acomoda a quienes sí van",
+   "shot": "es/40_lista"
+  },
+  {
+   "title": "Junta por afinidad",
+   "text": "Que todos conozcan a alguien",
+   "shot": "es/33_lista1"
+  },
+  {
+   "title": "Deja un margen",
+   "text": "Siempre hay algún cambio",
+   "shot": "es/32_confirmado"
+  }
+ ],
+ "cta": {
+  "text": "En In-Vite asignas invitados a cada mesa",
+  "line": "Diséñala gratis en"
+ }
+}
