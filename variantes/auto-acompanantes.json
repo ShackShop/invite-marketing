@@ -1,0 +1,29 @@
+{
+ "lang": "es",
+ "music": 3,
+ "hook": {
+  "text": "¿Cómo evitar que lleguen de más?",
+  "shot": "es/30_invitado_portada"
+ },
+ "tips": [
+  {
+   "title": "Di cuántos lugares",
+   "text": "Pon el número en cada invitación",
+   "shot": "es/37_sobre_personal"
+  },
+  {
+   "title": "Usa nombres",
+   "text": "Se entiende quién está invitado",
+   "shot": "es/29_invitado_sobre"
+  },
+  {
+   "title": "Pide confirmación",
+   "text": "Antes de cerrar el banquete",
+   "shot": "es/31_rsvp"
+  }
+ ],
+ "cta": {
+  "text": "En In-Vite mandas un enlace con sus lugares",
+  "line": "Diséñala gratis en"
+ }
+}
